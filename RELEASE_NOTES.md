@@ -1,6 +1,8 @@
 # ProtoBuf Release Notes
 
-## 0.0.25-dev - 2026-11-05
+## 0.0.26-dev - 2026-12-21
+
+## 0.0.25 - 2026-11-05
 
 ### Features
 
@@ -10,7 +12,7 @@
 
 - Update Go version to 1.27.2 (PR #154 by @chicco785)
 
-## 0.0.24-dev - 2026-11-05
+## 0.0.24 - 2026-11-05
 
 ### Features
 
@@ -30,13 +32,13 @@
 - Bump github.com/rabbitmq/amqp091-go from 1.13.0 to 1.14.0 in /examples/go (PR
   #151 by @dependabot[bot])
 
-## 0.0.23-dev - 2026-09-23
+## 0.0.23 - 2026-09-23
 
 ### Features
 
 - Add structured C37.118 channel names (PR #147 by @AntonioCeppellini)
 
-## 0.0.22-dev - 2026-09-14
+## 0.0.22 - 2026-09-14
 
 ### Features
 
