@@ -1,6 +1,13 @@
 # ProtoBuf Release Notes
 
-## 0.0.26-dev - 2026-12-21
+## 0.0.26-dev - 2026-12-23
+
+### Dependencies
+
+- Bump golangci/golangci-lint-action from 9.3.0 to 10.0.0 (PR #159 by
+  @dependabot\[bot\])
+- Bump github.com/klauspost/compress from 1.18.7 to 1.20.2 in /examples/go (PR
+  #157 by @dependabot\[bot\])
 
 ## 0.0.25 - 2026-11-05
 
@@ -28,9 +35,9 @@
 ### Dependencies
 
 - Bump github.com/klauspost/compress from 1.17.9 to 1.18.7 in /examples/go (PR
-  #152 by @dependabot[bot])
+  #152 by @dependabot\[bot\])
 - Bump github.com/rabbitmq/amqp091-go from 1.13.0 to 1.14.0 in /examples/go (PR
-  #151 by @dependabot[bot])
+  #151 by @dependabot\[bot\])
 
 ## 0.0.23 - 2026-09-23
 
@@ -56,18 +63,18 @@
 ### Dependencies
 
 - Bump google.golang.org/protobuf from 1.36.11 to 1.36.12 (PR #144 by
-  @dependabot[bot])
+  @dependabot\[bot\])
 - Bump github.com/rabbitmq/amqp091-go from 1.10.0 to 1.13.0 in /examples/go (PR
-  #148 by @dependabot[bot])
+  #148 by @dependabot\[bot\])
 - Bump github.com/stretchr/testify from 1.11.1 to 1.12.1 (PR #145 by
-  @dependabot[bot])
-- Bump actions/setup-go from 6 to 7 (PR #142 by @dependabot[bot])
+  @dependabot\[bot\])
+- Bump actions/setup-go from 6 to 7 (PR #142 by @dependabot\[bot\])
 - Bump golangci/golangci-lint-action from 9.2.1 to 9.3.0 (PR #141 by
-  @dependabot[bot])
+  @dependabot\[bot\])
 - Bump golangci/golangci-lint-action from 9 to 9.2.1 (PR #140 by
-  @dependabot[bot])
-- Bump actions/checkout from 6 to 7 (PR #139 by @dependabot[bot])
-- Bump protobuf from 5.29.5 to 5.29.6 (PR #133 by @dependabot[bot])
+  @dependabot\[bot\])
+- Bump actions/checkout from 6 to 7 (PR #139 by @dependabot\[bot\])
+- Bump protobuf from 5.29.5 to 5.29.6 (PR #133 by @dependabot\[bot\])
 
 ## 0.0.21 - 2026-01-15
 
@@ -84,11 +91,11 @@
 ### Dependencies
 
 - Bump github.com/ccoveille/go-safecast from 1.7.0 to 1.8.2 (PR #124 by
-  @dependabot[bot])
+  @dependabot\[bot\])
 - Bump google.golang.org/protobuf from 1.36.10 to 1.36.11 (PR #127 by
-  @dependabot[bot])
-- Bump actions/checkout from 5 to 6 (PR #125 by @dependabot[bot])
-- Bump golangci/golangci-lint-action from 8 to 9 (PR #123 by @dependabot[bot])
+  @dependabot\[bot\])
+- Bump actions/checkout from 5 to 6 (PR #125 by @dependabot\[bot\])
+- Bump golangci/golangci-lint-action from 8 to 9 (PR #123 by @dependabot\[bot\])
 
 ## 0.0.19 - 2025-10-24
 
@@ -133,11 +140,11 @@
 ### Dependencies
 
 - Bump github.com/ccoveille/go-safecast from 1.6.1 to 1.7.0 (PR #115 by
-  @dependabot[bot])
+  @dependabot\[bot\])
 - Bump google.golang.org/protobuf from 1.36.9 to 1.36.10 (PR #114 by
-  @dependabot[bot])
+  @dependabot\[bot\])
 - Bump google.golang.org/protobuf from 1.36.7 to 1.36.9 (PR #111 by
-  @dependabot[bot])
+  @dependabot\[bot\])
 
 ### Refactoring
 
@@ -152,17 +159,17 @@
 ### Dependencies
 
 - Bump github.com/stretchr/testify from 1.10.0 to 1.11.0 (PR #107 by
-  @dependabot[bot])
-- Bump actions/setup-go from 5 to 6 (PR #109 by @dependabot[bot])
-- Bump actions/checkout from 4 to 5 (PR #106 by @dependabot[bot])
+  @dependabot\[bot\])
+- Bump actions/setup-go from 5 to 6 (PR #109 by @dependabot\[bot\])
+- Bump actions/checkout from 4 to 5 (PR #106 by @dependabot\[bot\])
 - Bump google.golang.org/protobuf from 1.36.6 to 1.36.7 (PR #105 by
-  @dependabot[bot])
+  @dependabot\[bot\])
 
 ## 0.0.14 - 2025-06-19
 
 ### Dependencies
 
-- Bump protobuf from 5.26.0 to 5.29.5 (PR #102 by @dependabot[bot])
+- Bump protobuf from 5.26.0 to 5.29.5 (PR #102 by @dependabot\[bot\])
 
 ### Refactoring
 
@@ -173,7 +180,7 @@
 
 ### Dependencies
 
-- Bump golangci/golangci-lint-action from 7 to 8 (PR #95 by @dependabot[bot])
+- Bump golangci/golangci-lint-action from 7 to 8 (PR #95 by @dependabot\[bot\])
 
 ### Refactoring
 
@@ -205,16 +212,16 @@
 ### Dependencies
 
 - Bump google.golang.org/protobuf from 1.36.5 to 1.36.6 (PR #91 by
-  @dependabot[bot])
+  @dependabot\[bot\])
 - Bump github.com/ccoveille/go-safecast from 1.6.0 to 1.6.1 (PR #89 by
-  @dependabot[bot])
-- Bump golangci/golangci-lint-action from 6 to 7 (PR #90 by @dependabot[bot])
+  @dependabot\[bot\])
+- Bump golangci/golangci-lint-action from 6 to 7 (PR #90 by @dependabot\[bot\])
 - Bump github.com/ccoveille/go-safecast from 1.5.0 to 1.6.0 (PR #88 by
-  @dependabot[bot])
+  @dependabot\[bot\])
 - Bump google.golang.org/protobuf from 1.36.4 to 1.36.5 (PR #87 by
-  @dependabot[bot])
+  @dependabot\[bot\])
 - Bump google.golang.org/protobuf from 1.36.3 to 1.36.4 (PR #86 by
-  @dependabot[bot])
+  @dependabot\[bot\])
 
 ## 0.0.9 - 2025-01-21
 
@@ -230,17 +237,17 @@
 ### Dependencies
 
 - Bump google.golang.org/protobuf from 1.36.2 to 1.36.3 (PR #84 by
-  @dependabot[bot])
+  @dependabot\[bot\])
 - Bump google.golang.org/protobuf from 1.36.1 to 1.36.2 (PR #83 by
-  @dependabot[bot])
+  @dependabot\[bot\])
 - Bump github.com/ccoveille/go-safecast from 1.2.0 to 1.5.0 (PR #78 by
-  @dependabot[bot])
+  @dependabot\[bot\])
 - Bump google.golang.org/protobuf from 1.36.0 to 1.36.1 (PR #79 by
-  @dependabot[bot])
+  @dependabot\[bot\])
 - Bump github.com/stretchr/testify from 1.9.0 to 1.10.0 (PR #72 by
-  @dependabot[bot])
+  @dependabot\[bot\])
 - Bump google.golang.org/protobuf from 1.34.2 to 1.36.0 (PR #77 by
-  @dependabot[bot])
+  @dependabot\[bot\])
 
 ## 0.0.8 - 2024-12-17
 
@@ -268,7 +275,7 @@
 ### Dependencies
 
 - Bump google.golang.org/protobuf from 1.34.1 to 1.34.2 (PR #60 by
-  @dependabot[bot])
+  @dependabot\[bot\])
 
 ### Refactoring
 
@@ -294,7 +301,7 @@
 ### Dependencies
 
 - Bump google.golang.org/protobuf from 1.33.0 to 1.34.1 (PR #52 by
-  @dependabot[bot])
+  @dependabot\[bot\])
 
 ### Refactoring
 
@@ -313,9 +320,9 @@
 ### Dependencies
 
 - Bump github.com/stretchr/testify from 1.8.4 to 1.9.0 (PR #43 by
-  @dependabot[bot])
+  @dependabot\[bot\])
 - Bump google.golang.org/protobuf from 1.32.0 to 1.33.0 (PR #44 by
-  @dependabot[bot])
+  @dependabot\[bot\])
 
 ## 0.0.4 - 2024-02-21
 
@@ -330,7 +337,7 @@
 
 ### Dependencies
 
-- Bump github.com/google/uuid from 1.5.0 to 1.6.0 (PR #36 by @dependabot[bot])
+- Bump github.com/google/uuid from 1.5.0 to 1.6.0 (PR #36 by @dependabot\[bot\])
 
 ### Refactoring
 
@@ -349,14 +356,14 @@
 
 - Document headers/application properties data types for every Protobuf. (PR #27
   by @hiimjako)
-- [Documentation] Change fault id data type (PR #26 by @tejo)
+- \[Documentation\] Change fault id data type (PR #26 by @tejo)
 
 ### Dependencies
 
 - Bump google.golang.org/protobuf from 1.31.0 to 1.32.0 (PR #28 by
-  @dependabot[bot])
-- Bump github.com/google/uuid from 1.3.1 to 1.5.0 (PR #29 by @dependabot[bot])
-- Bump actions/setup-go from 4 to 5 (PR #25 by @dependabot[bot])
+  @dependabot\[bot\])
+- Bump github.com/google/uuid from 1.3.1 to 1.5.0 (PR #29 by @dependabot\[bot\])
+- Bump actions/setup-go from 4 to 5 (PR #25 by @dependabot\[bot\])
 
 ### Refactoring
 
